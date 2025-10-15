@@ -1,0 +1,35 @@
+# 忽略Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+
+# IDE配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 数据和日志文件
+data/*.json
+logs/*.log
+
+# 登录状态（敏感信息）
+auth/state.json
+
+# Playwright
+.playwright/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量
+.env
